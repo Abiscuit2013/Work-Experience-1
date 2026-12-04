@@ -790,8 +790,11 @@ img {
   header.site-header .site-header--home {
     flex-wrap: wrap;
   }
-  a.logo {
-    display: grid;
+  .site-footer a.logo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
     margin-top: 12px;
   }
   span.logo-mark {
