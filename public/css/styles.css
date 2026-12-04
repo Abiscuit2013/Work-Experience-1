@@ -281,6 +281,8 @@ img {
   gap: 56px;
 }
 
+
+
 .hero-text {
   flex: 1;
 }
@@ -790,11 +792,8 @@ img {
   header.site-header .site-header--home {
     flex-wrap: wrap;
   }
-  .site-footer a.logo {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-items: center;
+  a.logo {
+    display: grid;
     margin-top: 12px;
   }
   span.logo-mark {
@@ -806,10 +805,10 @@ img {
   ul.nav-links {
     justify-content: center;
   }
-  .hero-inner {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 56px;
+ .hero-inner {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 56px;
   }
 }
 
@@ -838,11 +837,11 @@ img {
     margin-top: 32px;
   }
 
-  span.eyebrow {
-    font-size: 16px;
-    margin-bottom: 32px;
-    letter-spacing: 0.1em;
-  }
+span.eyebrow {
+  font-size: 16px;
+  margin-bottom: 32px;
+  letter-spacing: 0.1em;
+}
 
   .feature-row {
     grid-template-columns: 1fr;
@@ -858,7 +857,7 @@ img {
     display: flex;
     flex-direction: column;
     gap: 28px;
-  }
+}
 
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
