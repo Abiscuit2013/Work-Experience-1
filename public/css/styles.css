@@ -114,10 +114,6 @@ img {
   margin-bottom: 48px;
 }
 
-.container .btn {
-  margin-top: 12px;
-}
-
 .btn {
   display: inline-block;
   padding: 14px 26px;
@@ -256,6 +252,7 @@ img {
 }
 
 .site-header--home .nav-links .btn {
+  margin-top: 12px;
   margin-left: 12px;
   padding: 10px 20px;
 }
@@ -280,8 +277,6 @@ img {
   align-items: center;
   gap: 56px;
 }
-
-
 
 .hero-text {
   flex: 1;
@@ -789,7 +784,7 @@ img {
 }
 
 @media (max-width: 980px) {
-  header.site-header .site-header--home {
+  .site-header--home {
     flex-wrap: wrap;
   }
   a.logo {
@@ -805,10 +800,10 @@ img {
   ul.nav-links {
     justify-content: center;
   }
- .hero-inner {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 56px;
+  .hero-inner {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 56px;
   }
 }
 
@@ -837,11 +832,11 @@ img {
     margin-top: 32px;
   }
 
-span.eyebrow {
-  font-size: 16px;
-  margin-bottom: 32px;
-  letter-spacing: 0.1em;
-}
+  span.eyebrow {
+    font-size: 16px;
+    margin-bottom: 32px;
+    letter-spacing: 0.1em;
+  }
 
   .feature-row {
     grid-template-columns: 1fr;
@@ -857,7 +852,7 @@ span.eyebrow {
     display: flex;
     flex-direction: column;
     gap: 28px;
-}
+  }
 
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
