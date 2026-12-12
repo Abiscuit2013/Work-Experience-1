@@ -856,11 +856,11 @@ img {
     order: 0;
   }
 
-  .playbook-grid {
+  /* .playbook-grid {
     display: flex;
     flex-direction: column;
     gap: 28px;
-  }
+  } */
 
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
