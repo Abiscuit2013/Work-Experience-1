@@ -1,6 +1,7 @@
 const form = document.getElementById("contact-form");
 const statusEl = document.getElementById("form-status");
 const phoneInput = document.querySelector("#phone_number");
+const formStartTime = Date.now();
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
@@ -8,6 +9,13 @@ form.addEventListener("submit", async (event) => {
   if (phoneInput.value.trim() !== "") {
     showSuccessMessage();
 
+    return;
+  }
+
+  const elapsedTime = Date.now() - formStartTime;
+
+  if (elapsedTime < 3000) {
+    showSuccessMessage();
     return;
   }
 
