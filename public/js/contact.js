@@ -7,6 +7,7 @@ form.addEventListener("submit", async (event) => {
   event.preventDefault();
 
   if (phoneInput.value.trim() !== "") {
+    form.reset();
     showSuccessMessage();
 
     return;
