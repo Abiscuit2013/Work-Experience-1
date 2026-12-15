@@ -15,6 +15,7 @@ form.addEventListener("submit", async (event) => {
   const elapsedTime = Date.now() - formStartTime;
 
   if (elapsedTime < 3000) {
+    form.reset();
     showSuccessMessage();
     return;
   }
