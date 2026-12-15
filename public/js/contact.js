@@ -36,6 +36,7 @@ async function submitForm() {
   statusEl.className = "form-status";
 
   const data = Object.fromEntries(new FormData(form));
+  data.timestamp = formStartTime;
 
   try {
     const response = await fetch("/contact", {
